@@ -1,5 +1,11 @@
 # dextinity-ingress
 
+## 1.0.1
+
+### Patch Changes
+
+- 1a18ac7: Add the chart repository as the chart's source, so that Renovate links pull requests for chart updates to the repository and shows the changelog
+
 ## 1.0.0
 
 ### Major Changes
